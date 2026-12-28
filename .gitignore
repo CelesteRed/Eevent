@@ -1,0 +1,6 @@
+node_modules
+dist
+data
+.env
+# Scripts for your own server
+deploy
